@@ -1,0 +1,13 @@
+name: actions journey CI
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+       - name: Get the code
+         uses: actions/checkout@v4
+       - name: runner's kernel details
+         run: hostnamectl
+       - name: repo fiel listing
+         run: ls-files | wc -l
+
