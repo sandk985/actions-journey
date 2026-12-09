@@ -1,0 +1,9 @@
+name: actions journey CI
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "hello from CI"
+
