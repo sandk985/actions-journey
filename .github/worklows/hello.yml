@@ -6,4 +6,5 @@ jobs:
     steps:
       - name: Say hello
         run: echo "hello from CI"
-
+      - name: Get the code
+        uses: actions/checkout@v4
